@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "572347809756",
+    "project_id": "finfree-a2945",
+    "storage_bucket": "finfree-a2945.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:572347809756:android:8ab71fc00c27019c7b5919",
+        "android_client_info": {
+          "package_name": "com.finfree.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "572347809756-8g1rnp4ifrc5953d565sgc2hmfk3kiem.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.finfree.app",
+            "certificate_hash": "ffb2e304ebf23b55235f3f40eea5e258ec1ea9b3"
+          }
+        },
+        {
+          "client_id": "572347809756-n4l2npkv9s78qtm2gepk3uqoodvnf2tr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv-qD_JkJxXpbScrrbXUSnPx111NBVqhk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "572347809756-n4l2npkv9s78qtm2gepk3uqoodvnf2tr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

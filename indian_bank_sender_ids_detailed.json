@@ -1,0 +1,328 @@
+{
+  "banks": [
+    {
+      "bank_name": "State Bank of India",
+      "bank_code": "SBI",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-SBIPSG", "JK-SBIUPI", "VM-SBIYNO", "AX-SBIUPI"],
+        "transaction_alerts": ["AD-SBIINB", "VM-SBIINB", "JK-SBIINB"],
+        "debit_card": ["AD-SBICRD", "VM-SBICRD", "ATMSBI"],
+        "credit_card": ["AD-SBICAC", "VM-SBICAC", "SBICARD"],
+        "otp": ["VM-SBISEC", "AD-SBISEC", "SBIOTP"],
+        "general": ["SBIINB", "SBIPSG", "STBSMS"]
+      }
+    },
+    {
+      "bank_name": "HDFC Bank",
+      "bank_code": "HDFC",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-HDFCBK", "VM-HDFCBK", "AX-HDFCBK"],
+        "transaction_alerts": ["AD-HDFCBK", "VM-HDFCBK", "HDFCBK"],
+        "debit_card": ["VM-HDBANK", "AD-HDBANK", "HDBANK"],
+        "credit_card": ["HDFCCC", "VM-HDFCCC"],
+        "otp": ["VM-HDFCBK", "HDFCBN"],
+        "general": ["HDFCBK", "HDBANK", "HDFCBN"]
+      }
+    },
+    {
+      "bank_name": "ICICI Bank",
+      "bank_code": "ICICI",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-ICICIB", "VM-ICICIB", "AX-ICICIB"],
+        "transaction_alerts": ["AD-ICICIB", "VM-ICICIB", "ICICIB"],
+        "debit_card": ["ATMICA", "VM-ATMICA", "ICICDN"],
+        "credit_card": ["ICICCI", "VM-ICICCI"],
+        "otp": ["ICIBNK", "VM-ICIBNK"],
+        "general": ["ICICIB", "ICIBNK", "ICICSM"]
+      }
+    },
+    {
+      "bank_name": "Axis Bank",
+      "bank_code": "AXIS",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-AXISBK", "VM-AXISBK", "AX-AXISBK"],
+        "transaction_alerts": ["AD-AXISBK", "VM-AXISBK", "AXISBK"],
+        "debit_card": ["VM-AXSBNK", "AXSBNK"],
+        "credit_card": ["AXISCC", "VM-AXISCC"],
+        "otp": ["AXIBNK", "VM-AXIBNK"],
+        "general": ["AXISBK", "AXSBNK", "AXIBNK"]
+      }
+    },
+    {
+      "bank_name": "Kotak Mahindra Bank",
+      "bank_code": "KOTAK",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-KOTAKB", "VM-KOTAKB", "AX-KOTAKB"],
+        "transaction_alerts": ["AD-KOTAKB", "VM-KOTAKB", "KOTAKB"],
+        "debit_card": ["VM-KOTAK", "KOTAK"],
+        "credit_card": ["KOTAKC", "VM-KOTAKC"],
+        "otp": ["KOTAKB", "VM-KOTAKB"],
+        "general": ["KOTAKB", "KOTAK", "KMBANK"]
+      }
+    },
+    {
+      "bank_name": "Punjab National Bank",
+      "bank_code": "PNB",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-PNBSMS", "VM-PNBSMS", "AX-PNBSMS"],
+        "transaction_alerts": ["AD-PNBALR", "VM-PNBALR", "PNBALR"],
+        "debit_card": ["PNBATM", "VM-PNBATM"],
+        "credit_card": ["PNBCRD", "VM-PNBCRD"],
+        "otp": ["PNBOTP", "VM-PNBOTP"],
+        "general": ["PNBSMS", "PNBALR", "PNBBNK"]
+      }
+    },
+    {
+      "bank_name": "Bank of Baroda",
+      "bank_code": "BOB",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-BOBALR", "VM-BOBALR", "AX-BOBALR"],
+        "transaction_alerts": ["AD-BOBART", "VM-BOBART", "BOBART"],
+        "debit_card": ["BOBATM", "VM-BOBATM"],
+        "credit_card": ["BOBCRD", "VM-BOBCRD"],
+        "otp": ["BOBOTP", "VM-BOBOTP"],
+        "general": ["BOBALR", "BOBART", "BOBBNK"]
+      }
+    },
+    {
+      "bank_name": "Bank of India",
+      "bank_code": "BOI",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-BOISMS", "VM-BOISMS", "AX-BOISMS"],
+        "transaction_alerts": ["AD-BOIALR", "VM-BOIALR", "BOIALR"],
+        "debit_card": ["BOIATM", "VM-BOIATM"],
+        "credit_card": ["BOICRD", "VM-BOICRD"],
+        "otp": ["BOIOTP", "VM-BOIOTP"],
+        "general": ["BOISMS", "BOIALR", "BOISEC"]
+      }
+    },
+    {
+      "bank_name": "Canara Bank",
+      "bank_code": "CANARA",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-CANARB", "VM-CANARB", "AX-CANARB"],
+        "transaction_alerts": ["AD-CNRBNK", "VM-CNRBNK", "CNRBNK"],
+        "debit_card": ["CNRATM", "VM-CNRATM"],
+        "credit_card": ["CNRCRD", "VM-CNRCRD"],
+        "otp": ["CNROTP", "VM-CNROTP"],
+        "general": ["CANARB", "CNRBNK", "CANARA"]
+      }
+    },
+    {
+      "bank_name": "Union Bank of India",
+      "bank_code": "UNION",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-UBIBNK", "VM-UBIBNK", "AX-UBIBNK"],
+        "transaction_alerts": ["AD-UBISMS", "VM-UBISMS", "UBISMS"],
+        "debit_card": ["UBIATM", "VM-UBIATM"],
+        "credit_card": ["UBICRD", "VM-UBICRD"],
+        "otp": ["UBIOTP", "VM-UBIOTP"],
+        "general": ["UBIBNK", "UBISMS", "UNIONB"]
+      }
+    },
+    {
+      "bank_name": "Indian Bank",
+      "bank_code": "INDIAN",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-INBANK", "VM-INBANK", "AX-INBANK"],
+        "transaction_alerts": ["AD-INDBNK", "VM-INDBNK", "INDBNK"],
+        "debit_card": ["INDATM", "VM-INDATM"],
+        "credit_card": ["INDCRD", "VM-INDCRD"],
+        "otp": ["INDOTP", "VM-INDOTP"],
+        "general": ["INBANK", "INDBNK", "INDIAN"]
+      }
+    },
+    {
+      "bank_name": "Yes Bank",
+      "bank_code": "YES",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-YESBNK", "VM-YESBNK", "AX-YESBNK"],
+        "transaction_alerts": ["AD-YESBAN", "VM-YESBAN", "YESBAN"],
+        "debit_card": ["YESATM", "VM-YESATM"],
+        "credit_card": ["YESCRD", "VM-YESCRD"],
+        "otp": ["YESOTP", "VM-YESOTP"],
+        "general": ["YESBNK", "YESBAN", "YESBANK"]
+      }
+    },
+    {
+      "bank_name": "IndusInd Bank",
+      "bank_code": "INDUSIND",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-INDBNK", "VM-INDBNK", "AX-INDBNK"],
+        "transaction_alerts": ["AD-IDBINB", "VM-IDBINB", "IDBINB"],
+        "debit_card": ["INDATM", "VM-INDATM"],
+        "credit_card": ["INDCRD", "VM-INDCRD"],
+        "otp": ["INDOTP", "VM-INDOTP"],
+        "general": ["INDBNK", "IDBINB", "INDUSB"]
+      }
+    },
+    {
+      "bank_name": "IDFC First Bank",
+      "bank_code": "IDFC",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-IDFCFB", "VM-IDFCFB", "AX-IDFCFB"],
+        "transaction_alerts": ["AD-IDFCBK", "VM-IDFCBK", "IDFCBK"],
+        "debit_card": ["IDFATM", "VM-IDFATM"],
+        "credit_card": ["IDFCCC", "VM-IDFCCC"],
+        "otp": ["IDFCOT", "VM-IDFCOT"],
+        "general": ["IDFCFB", "IDFCBK", "IDFIRST"]
+      }
+    },
+    {
+      "bank_name": "Federal Bank",
+      "bank_code": "FEDERAL",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-FEDERA", "VM-FEDERA", "AX-FEDERA"],
+        "transaction_alerts": ["AD-FEDBNK", "VM-FEDBNK", "FEDBNK"],
+        "debit_card": ["FEDATM", "VM-FEDATM"],
+        "credit_card": ["FEDCRD", "VM-FEDCRD"],
+        "otp": ["FEDOTP", "VM-FEDOTP"],
+        "general": ["FEDERA", "FEDBNK", "FEDERAL"]
+      }
+    },
+    {
+      "bank_name": "RBL Bank",
+      "bank_code": "RBL",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-RBLBNK", "VM-RBLBNK", "AX-RBLBNK"],
+        "transaction_alerts": ["AD-RBLBAN", "VM-RBLBAN", "RBLBAN"],
+        "debit_card": ["RBLATM", "VM-RBLATM"],
+        "credit_card": ["RBLCRD", "VM-RBLCRD"],
+        "otp": ["RBLOTP", "VM-RBLOTP"],
+        "general": ["RBLBNK", "RBLBAN", "RBLBANK"]
+      }
+    },
+    {
+      "bank_name": "Paytm Payments Bank",
+      "bank_code": "PAYTM",
+      "bank_type": "Payments Bank",
+      "sender_ids": {
+        "upi": ["AD-PAYTMB", "VM-PAYTMB", "AX-PAYTMB"],
+        "transaction_alerts": ["AD-PYTMSG", "VM-PYTMSG", "PYTMSG"],
+        "debit_card": [],
+        "credit_card": [],
+        "otp": ["PAYTMO", "VM-PAYTMO"],
+        "general": ["PAYTMB", "PYTMSG", "PAYTM"]
+      }
+    },
+    {
+      "bank_name": "HSBC Bank",
+      "bank_code": "HSBC",
+      "bank_type": "Foreign Bank",
+      "sender_ids": {
+        "upi": ["AD-HSBCIN", "VM-HSBCIN"],
+        "transaction_alerts": ["AD-HSBCBK", "VM-HSBCBK", "HSBCBK"],
+        "debit_card": ["HSBCDC", "VM-HSBCDC"],
+        "credit_card": ["HSBCCC", "VM-HSBCCC"],
+        "otp": ["HSBCOT", "VM-HSBCOT"],
+        "general": ["HSBCIN", "HSBCBK", "HSBC"]
+      }
+    },
+    {
+      "bank_name": "Standard Chartered Bank",
+      "bank_code": "SCB",
+      "bank_type": "Foreign Bank",
+      "sender_ids": {
+        "upi": ["AD-SCBANK", "VM-SCBANK"],
+        "transaction_alerts": ["AD-SCBALR", "VM-SCBALR", "SCBALR"],
+        "debit_card": ["SCBATM", "VM-SCBATM"],
+        "credit_card": ["SCBCRD", "VM-SCBCRD"],
+        "otp": ["SCBOTP", "VM-SCBOTP"],
+        "general": ["SCBANK", "SCBALR", "STCHRB"]
+      }
+    },
+    {
+      "bank_name": "Citibank",
+      "bank_code": "CITI",
+      "bank_type": "Foreign Bank",
+      "sender_ids": {
+        "upi": ["AD-CITIBK", "VM-CITIBK"],
+        "transaction_alerts": ["AD-CITIBN", "VM-CITIBN", "CITIBN"],
+        "debit_card": ["CITIATM", "VM-CITIATM"],
+        "credit_card": ["CITICC", "VM-CITICC"],
+        "otp": ["CITIOT", "VM-CITIOT"],
+        "general": ["CITIBK", "CITIBN", "CITI"]
+      }
+    },
+    {
+      "bank_name": "AU Small Finance Bank",
+      "bank_code": "AU",
+      "bank_type": "Small Finance Bank",
+      "sender_ids": {
+        "upi": ["AD-AUBANK", "VM-AUBANK", "AX-AUBANK"],
+        "transaction_alerts": ["AD-AUSFBK", "VM-AUSFBK", "AUSFBK"],
+        "debit_card": ["AUATM", "VM-AUATM"],
+        "credit_card": ["AUCRD", "VM-AUCRD"],
+        "otp": ["AUOTP", "VM-AUOTP"],
+        "general": ["AUBANK", "AUSFBK", "AUSFB"]
+      }
+    },
+    {
+      "bank_name": "Bandhan Bank",
+      "bank_code": "BANDHAN",
+      "bank_type": "Private Sector",
+      "sender_ids": {
+        "upi": ["AD-BANDAN", "VM-BANDAN", "AX-BANDAN"],
+        "transaction_alerts": ["AD-BDNBNK", "VM-BDNBNK", "BDNBNK"],
+        "debit_card": ["BDNATM", "VM-BDNATM"],
+        "credit_card": ["BDNCRD", "VM-BDNCRD"],
+        "otp": ["BDNOTP", "VM-BDNOTP"],
+        "general": ["BANDAN", "BDNBNK", "BANDHAN"]
+      }
+    },
+    {
+      "bank_name": "IDBI Bank",
+      "bank_code": "IDBI",
+      "bank_type": "Public Sector",
+      "sender_ids": {
+        "upi": ["AD-IDBIBN", "VM-IDBIBN", "AX-IDBIBN"],
+        "transaction_alerts": ["AD-IDBSMS", "VM-IDBSMS", "IDBSMS"],
+        "debit_card": ["IDBATM", "VM-IDBATM"],
+        "credit_card": ["IDBCRD", "VM-IDBCRD"],
+        "otp": ["IDBOTP", "VM-IDBOTP"],
+        "general": ["IDBIBN", "IDBSMS", "IDBI"]
+      }
+    }
+  ],
+  "sender_id_patterns": {
+    "description": "Common SMS sender ID patterns used by Indian banks",
+    "patterns": {
+      "AD-XXXXXX": "Advertisement/promotional messages",
+      "VM-XXXXXX": "Variable marketing/transactional messages",
+      "AX-XXXXXX": "Axis type messages",
+      "JK-XXXXXX": "Jammu & Kashmir region specific",
+      "TX-XXXXXX": "Transaction specific messages",
+      "BP-XXXXXX": "Business promotional",
+      "LD-XXXXXX": "Lead generation/marketing"
+    },
+    "service_specific": {
+      "UPI": "Usually contains 'UPI' in sender ID (e.g., AD-SBIUPI, VM-HDFCBK)",
+      "OTP": "Contains 'OTP' or 'SEC' (e.g., SBIOTP, VM-HDFCBK)",
+      "ATM": "Contains 'ATM' (e.g., ATMSBI, ATMICA)",
+      "Credit_Card": "Contains 'CC' or 'CRD' (e.g., HDFCCC, AXISCC)",
+      "General_Alerts": "Bank name abbreviation (e.g., HDFCBK, AXISBK)"
+    }
+  },
+  "metadata": {
+    "total_banks": 23,
+    "last_updated": "2024-03",
+    "note": "Sender IDs can vary by telecom operator, region, and message type. The same bank may use different IDs for different services.",
+    "disclaimer": "This list is for reference only. Actual sender IDs may vary and banks may introduce new IDs or retire old ones."
+  }
+}

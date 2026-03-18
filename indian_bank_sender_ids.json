@@ -1,0 +1,286 @@
+{
+  "banks": [
+    {
+      "bank_name": "State Bank of India",
+      "bank_code": "SBI",
+      "bank_type": "Public Sector",
+      "sender_ids": ["SBIINB", "SBIPSG", "SBISEC", "ATMSBI", "HDFCBK"]
+    },
+    {
+      "bank_name": "HDFC Bank",
+      "bank_code": "HDFC",
+      "bank_type": "Private Sector",
+      "sender_ids": ["HDFCBK", "HDBANK", "HDFCBN"]
+    },
+    {
+      "bank_name": "ICICI Bank",
+      "bank_code": "ICICI",
+      "bank_type": "Private Sector",
+      "sender_ids": ["ICICIB", "ICIBNK", "ATMICA"]
+    },
+    {
+      "bank_name": "Axis Bank",
+      "bank_code": "AXIS",
+      "bank_type": "Private Sector",
+      "sender_ids": ["AXISBK", "AXSBNK", "AXIBNK"]
+    },
+    {
+      "bank_name": "Kotak Mahindra Bank",
+      "bank_code": "KOTAK",
+      "bank_type": "Private Sector",
+      "sender_ids": ["KOTAKB", "KOTAK"]
+    },
+    {
+      "bank_name": "Punjab National Bank",
+      "bank_code": "PNB",
+      "bank_type": "Public Sector",
+      "sender_ids": ["PNBSMS", "PNBALR"]
+    },
+    {
+      "bank_name": "Bank of Baroda",
+      "bank_code": "BOB",
+      "bank_type": "Public Sector",
+      "sender_ids": ["BOBALR", "BOBART"]
+    },
+    {
+      "bank_name": "Bank of India",
+      "bank_code": "BOI",
+      "bank_type": "Public Sector",
+      "sender_ids": ["BOISMS", "BOIALR"]
+    },
+    {
+      "bank_name": "Canara Bank",
+      "bank_code": "CANARA",
+      "bank_type": "Public Sector",
+      "sender_ids": ["CANARB", "CNRBNK"]
+    },
+    {
+      "bank_name": "Union Bank of India",
+      "bank_code": "UNION",
+      "bank_type": "Public Sector",
+      "sender_ids": ["UBIBNK", "UBISMS"]
+    },
+    {
+      "bank_name": "Indian Bank",
+      "bank_code": "INDIAN",
+      "bank_type": "Public Sector",
+      "sender_ids": ["INBANK", "INDBNK"]
+    },
+    {
+      "bank_name": "Central Bank of India",
+      "bank_code": "CBI",
+      "bank_type": "Public Sector",
+      "sender_ids": ["CBIBNK", "CNTBNK"]
+    },
+    {
+      "bank_name": "Indian Overseas Bank",
+      "bank_code": "IOB",
+      "bank_type": "Public Sector",
+      "sender_ids": ["IOBSMS", "IOBALR"]
+    },
+    {
+      "bank_name": "UCO Bank",
+      "bank_code": "UCO",
+      "bank_type": "Public Sector",
+      "sender_ids": ["UCOBNK", "UCOSMS"]
+    },
+    {
+      "bank_name": "Bank of Maharashtra",
+      "bank_code": "BOM",
+      "bank_type": "Public Sector",
+      "sender_ids": ["BOMBNK", "BOMSMS"]
+    },
+    {
+      "bank_name": "Punjab & Sind Bank",
+      "bank_code": "PSB",
+      "bank_type": "Public Sector",
+      "sender_ids": ["PSBSMS", "PSBBNK"]
+    },
+    {
+      "bank_name": "Yes Bank",
+      "bank_code": "YES",
+      "bank_type": "Private Sector",
+      "sender_ids": ["YESBNK", "YESBAN"]
+    },
+    {
+      "bank_name": "IndusInd Bank",
+      "bank_code": "INDUSIND",
+      "bank_type": "Private Sector",
+      "sender_ids": ["INDBNK", "IDBINB"]
+    },
+    {
+      "bank_name": "IDFC First Bank",
+      "bank_code": "IDFC",
+      "bank_type": "Private Sector",
+      "sender_ids": ["IDFCFB", "IDFCBK"]
+    },
+    {
+      "bank_name": "Federal Bank",
+      "bank_code": "FEDERAL",
+      "bank_type": "Private Sector",
+      "sender_ids": ["FEDERA", "FEDBNK"]
+    },
+    {
+      "bank_name": "RBL Bank",
+      "bank_code": "RBL",
+      "bank_type": "Private Sector",
+      "sender_ids": ["RBLBNK", "RBLBAN"]
+    },
+    {
+      "bank_name": "Karur Vysya Bank",
+      "bank_code": "KVB",
+      "bank_type": "Private Sector",
+      "sender_ids": ["KVBBNK", "KVBSMS"]
+    },
+    {
+      "bank_name": "South Indian Bank",
+      "bank_code": "SIB",
+      "bank_type": "Private Sector",
+      "sender_ids": ["SIBSMS", "SIBBNK"]
+    },
+    {
+      "bank_name": "City Union Bank",
+      "bank_code": "CUB",
+      "bank_type": "Private Sector",
+      "sender_ids": ["CUBBNK", "CUBSMS"]
+    },
+    {
+      "bank_name": "Jammu & Kashmir Bank",
+      "bank_code": "JKB",
+      "bank_type": "Private Sector",
+      "sender_ids": ["JKBANK", "JKBSMS"]
+    },
+    {
+      "bank_name": "DCB Bank",
+      "bank_code": "DCB",
+      "bank_type": "Private Sector",
+      "sender_ids": ["DCBBNK", "DCBSMS"]
+    },
+    {
+      "bank_name": "Bandhan Bank",
+      "bank_code": "BANDHAN",
+      "bank_type": "Private Sector",
+      "sender_ids": ["BANDAN", "BDNBNK"]
+    },
+    {
+      "bank_name": "IDBI Bank",
+      "bank_code": "IDBI",
+      "bank_type": "Public Sector",
+      "sender_ids": ["IDBIBN", "IDBSMS"]
+    },
+    {
+      "bank_name": "HSBC Bank",
+      "bank_code": "HSBC",
+      "bank_type": "Foreign Bank",
+      "sender_ids": ["HSBCIN", "HSBCBK"]
+    },
+    {
+      "bank_name": "Standard Chartered Bank",
+      "bank_code": "SCB",
+      "bank_type": "Foreign Bank",
+      "sender_ids": ["SCBANK", "SCBALR"]
+    },
+    {
+      "bank_name": "Citibank",
+      "bank_code": "CITI",
+      "bank_type": "Foreign Bank",
+      "sender_ids": ["CITIBK", "CITIBN"]
+    },
+    {
+      "bank_name": "Deutsche Bank",
+      "bank_code": "DEUTSCHE",
+      "bank_type": "Foreign Bank",
+      "sender_ids": ["DBSSMS", "DBSBNK"]
+    },
+    {
+      "bank_name": "DBS Bank",
+      "bank_code": "DBS",
+      "bank_type": "Foreign Bank",
+      "sender_ids": ["DBSBNK", "DBSIND"]
+    },
+    {
+      "bank_name": "Barclays Bank",
+      "bank_code": "BARCLAYS",
+      "bank_type": "Foreign Bank",
+      "sender_ids": ["BARCLY", "BRCSMS"]
+    },
+    {
+      "bank_name": "American Express Bank",
+      "bank_code": "AMEX",
+      "bank_type": "Foreign Bank",
+      "sender_ids": ["AMEXBK", "AMEXIN"]
+    },
+    {
+      "bank_name": "Paytm Payments Bank",
+      "bank_code": "PAYTM",
+      "bank_type": "Payments Bank",
+      "sender_ids": ["PAYTMB", "PYTMSG"]
+    },
+    {
+      "bank_name": "Airtel Payments Bank",
+      "bank_code": "AIRTEL",
+      "bank_type": "Payments Bank",
+      "sender_ids": ["APBSMS", "APBANK"]
+    },
+    {
+      "bank_name": "India Post Payments Bank",
+      "bank_code": "IPPB",
+      "bank_type": "Payments Bank",
+      "sender_ids": ["IPPBSM", "IPPBNK"]
+    },
+    {
+      "bank_name": "Fino Payments Bank",
+      "bank_code": "FINO",
+      "bank_type": "Payments Bank",
+      "sender_ids": ["FINOBN", "FINOSM"]
+    },
+    {
+      "bank_name": "AU Small Finance Bank",
+      "bank_code": "AU",
+      "bank_type": "Small Finance Bank",
+      "sender_ids": ["AUBANK", "AUSFBK"]
+    },
+    {
+      "bank_name": "Equitas Small Finance Bank",
+      "bank_code": "EQUITAS",
+      "bank_type": "Small Finance Bank",
+      "sender_ids": ["ESFBNK", "EQTBNK"]
+    },
+    {
+      "bank_name": "Ujjivan Small Finance Bank",
+      "bank_code": "UJJIVAN",
+      "bank_type": "Small Finance Bank",
+      "sender_ids": ["UJVSFB", "UJVBNK"]
+    },
+    {
+      "bank_name": "Utkarsh Small Finance Bank",
+      "bank_code": "UTKARSH",
+      "bank_type": "Small Finance Bank",
+      "sender_ids": ["UTKSMS", "UTKBNK"]
+    },
+    {
+      "bank_name": "Jana Small Finance Bank",
+      "bank_code": "JANA",
+      "bank_type": "Small Finance Bank",
+      "sender_ids": ["JANABN", "JNASMS"]
+    },
+    {
+      "bank_name": "Suryoday Small Finance Bank",
+      "bank_code": "SURYODAY",
+      "bank_type": "Small Finance Bank",
+      "sender_ids": ["SSFBSM", "SSFBNK"]
+    }
+  ],
+  "metadata": {
+    "total_banks": 46,
+    "last_updated": "2024-03",
+    "categories": {
+      "public_sector_banks": 15,
+      "private_sector_banks": 18,
+      "foreign_banks": 7,
+      "payments_banks": 4,
+      "small_finance_banks": 6
+    },
+    "note": "Sender IDs may vary based on service type (alerts, OTP, promotional). Some banks use different IDs for different services."
+  }
+}

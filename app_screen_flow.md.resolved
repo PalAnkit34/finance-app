@@ -1,0 +1,140 @@
+# FinFree — Complete Screen List & App Flow
+
+## Bottom Navigation Bar (4 tabs + FAB)
+
+| Position | Tab | Route | Screen File |
+|----------|-----|-------|-------------|
+| 1 | 🏠 Home | `main/home` | [HomeDashboard.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/home/HomeDashboard.kt) |
+| 2 | 💳 Accounts | `main/accounts` | [AccountsScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/accounts/AccountsScreen.kt) |
+| 3 | ➕ **FAB** | `add_transaction` | [AddTransactionScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/AddTransactionScreen.kt) |
+| 4 | 📊 Reports | `main/reports` | [ReportsScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/reports/ReportsScreen.kt) |
+| 5 | 🔍 Search | `main/search` | [SearchScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/search/SearchScreen.kt) |
+
+---
+
+## All Screens by Module (38 total)
+
+### 🔐 Auth Flow (8 screens)
+
+| # | Screen | Route | File |
+|---|--------|-------|------|
+| 1 | Welcome | `welcome` | [WelcomeScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/auth/WelcomeScreen.kt) |
+| 2 | Login (Email + Google) | [login](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/data/notifications/NotificationHelper.kt#20-32) | [LoginScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/auth/LoginScreen.kt) |
+| 3 | Onboarding Step 1 (Name) | `onboarding/step1` | _(inline composable)_ |
+| 4 | Currency Selection | `onboarding/currency` | [CurrencySelectionScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/auth/CurrencySelectionScreen.kt) |
+| 5 | Onboarding Steps 2–4 | `onboarding/step2..4` | _(inline composables)_ |
+| 6 | Terms of Service | `onboarding/terms` | [TermsOfServiceScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/auth/TermsOfServiceScreen.kt) |
+| 7 | Onboarding Step 5 (Sign Up) | `onboarding/step5` | _(inline composable)_ |
+| 8 | OTP Verification | `otp-verify/{phone}/{id}` | [OTPVerificationScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/auth/OTPVerificationScreen.kt) |
+| 9 | Onboarding Complete | `onboarding/complete/{name}` | [OnboardingCompleteScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/auth/OnboardingCompleteScreen.kt) |
+| 10 | Permissions | `permissions` | [PermissionsScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/auth/PermissionsScreen.kt) |
+
+### 🏠 Home (1 screen + widgets)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Home Dashboard | `main/home` | [HomeDashboard.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/home/HomeDashboard.kt) |
+
+**Widget Grid** links to 14 routes: Budget, Assets, Bill Splitter, Loans, Goals, Labels, Analytics, Recurring, Categories, Weekly, Places, People, Calendar Heatmap, Trend Graph
+
+### 💰 Expenses (5 screens + 3 sheets)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Expense List | `main/expenses` | [ExpenseListScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/ExpenseListScreen.kt) |
+| Add Transaction | `add_transaction` | [AddTransactionScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/AddTransactionScreen.kt) |
+| Auto Expense (Bank SMS) | `auto_expense` | [BankSelectionScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/BankSelectionScreen.kt) |
+| Split Expense Sheet | _(bottom sheet)_ | [SplitExpenseSheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/SplitExpenseSheet.kt) |
+| Expense Entry Sheet | _(overlay)_ | [ExpenseEntrySheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/ExpenseEntrySheet.kt) |
+| Income Entry Sheet | _(overlay)_ | [IncomeEntrySheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/IncomeEntrySheet.kt) |
+| Edit Expense Sheet | _(overlay)_ | [EditExpenseSheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/EditExpenseSheet.kt) |
+
+### 💳 Accounts (2 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Accounts List | `main/accounts` | [AccountsScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/accounts/AccountsScreen.kt) |
+| Add Account | `accounts/add` | [AddAccountScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/accounts/AddAccountScreen.kt) |
+
+### 📊 Reports & Search (2 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Reports | `main/reports` | [ReportsScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/reports/ReportsScreen.kt) |
+| Search | `main/search` | [SearchScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/search/SearchScreen.kt) |
+
+### 📋 Budget (2 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Budget Overview | `budget/overview` | [BudgetOverviewScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/budget/BudgetOverviewScreen.kt) |
+| Budget Edit | `budget/edit` | [BudgetEditScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/budget/BudgetEditScreen.kt) |
+
+### 🎯 Goals (4 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Goals Overview | `main/goals` | [GoalsOverviewScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/goals/GoalsOverviewScreen.kt) |
+| Goal Detail | `goal/{goalId}` | [GoalDetailScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/goals/GoalDetailScreen.kt) |
+| Goal Create | `goal/create` | [GoalCreateScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/goals/GoalCreateScreen.kt) |
+| Goal Contribute | `goal/contribute/{goalId}` | [GoalContributionSheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/goals/GoalContributionSheet.kt) |
+
+### 📅 Bills (2 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Bill Calendar | `bills` | [BillCalendarScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/bills/BillCalendarScreen.kt) |
+| Bill Add/Edit | `bill/add` | [BillAddEditScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/bills/BillAddEditScreen.kt) |
+
+### 🏆 Savings Challenges (3 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Challenges List | `challenges` | [SavingsChallengesScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/SavingsChallengesScreen.kt) |
+| Create Challenge | `challenges/create` | [CreateChallengeScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/CreateChallengeScreen.kt) |
+| Challenge Detail | `challenges/detail/{id}` | [ChallengeDetailScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeDetailScreen.kt) |
+
+### 👥 Social / Shared (2 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Shared Budget | `shared-budget` | [SharedBudgetScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/shared/SharedBudgetScreen.kt) |
+| Bank Linking | `bank/linking` | [BankAccountLinkingScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/banking/BankAccountLinkingScreen.kt) |
+
+### 📚 Learn (2 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Education Library | `main/learn` | [EducationLibraryScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/learn/EducationLibraryScreen.kt) |
+| Lesson Detail | `lesson/{moduleId}` | [LessonDetailScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/learn/LessonDetailScreen.kt) |
+
+### ⚙️ Settings & Utilities (5 screens)
+
+| Screen | Route | File |
+|--------|-------|------|
+| Profile Settings | `profile` | [ProfileSettingsScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/profile/ProfileSettingsScreen.kt) |
+| PIN Setup | `security/pin-setup` | [SecurityScreens.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/security/SecurityScreens.kt) |
+| Export Data | `export` | [ExportScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/export/ExportScreen.kt) |
+| Theme Settings | `settings/theme` | [ThemeScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/settings/ThemeScreen.kt) |
+
+---
+
+## App Flow Diagram
+
+
+
+
+---
+
+## Sheet Overlays (no route, shown over current screen)
+
+| Sheet | Trigger | File |
+|-------|---------|------|
+| Expense Entry | Old entry (deprecated) | [ExpenseEntrySheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/ExpenseEntrySheet.kt) |
+| Income Entry | Old entry (deprecated) | [IncomeEntrySheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/IncomeEntrySheet.kt) |
+| Edit Expense | Tap expense in list | [EditExpenseSheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/EditExpenseSheet.kt) |
+| Split Expense | Toggle in AddTransaction | [SplitExpenseSheet.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/expenses/SplitExpenseSheet.kt) |
+
+## Deep Link Support
+
+Notification taps can route to: `home`, `expenses`, `accounts`, `goals`, `reports`, [budget](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/data/local/AppDatabase.kt#33-34), `bills`, `profile`, `challenges`, `learn`, `search`, `export`, `theme`, `add_account`, `add_expense`

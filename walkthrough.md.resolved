@@ -1,0 +1,58 @@
+# Gamified Challenge System + Shared Budget Sync — Walkthrough
+
+## Architecture
+
+```mermaid
+graph TD
+    subgraph Challenge System
+        FS1[("☁️ Firestore")] -->|snapshot listeners| CR["ChallengeRepository"]
+        CR -->|Flow| CVM["ChallengeViewModel"]
+        CVM -->|StateFlow| S1["SavingsChallengesScreen"]
+        CVM -->|StateFlow| S2["CreateChallengeScreen"]
+        CVM -->|StateFlow| S3["ChallengeDetailScreen"]
+        CVM -->|StateFlow| S4["ChallengeLeaderboardScreen"]
+    end
+
+    subgraph Shared Budget
+        FS2[("☁️ Firestore")] -->|snapshot listeners| SBR["SharedBudgetRepository"]
+        SB[("📊 Supabase")] -->|REST| SBR
+        SBR -->|Flow| ROOM[("📱 Room DB")]
+        ROOM -->|Flow| SBVM["SharedBudgetViewModel"]
+        SBVM -->|StateFlow| SBS["SharedBudgetScreen"]
+    end
+```
+
+---
+
+## Step 1: Data Layer ✅
+
+| File | What |
+|---|---|
+| [ChallengeModels.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/data/model/ChallengeModels.kt) | Challenge, ChallengeParticipant, ChallengeActivity, UserRanking, PointRewards |
+| [SharedBudgetModels.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/data/model/SharedBudgetModels.kt) | FirestoreSharedBudget, FirestoreBudgetMember, FirestoreBudgetExpense, BudgetInvite |
+| [ChallengeRepository.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/data/repository/ChallengeRepository.kt) | Firestore CRUD + real-time observers |
+| [FirebaseModule.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/di/FirebaseModule.kt) | Hilt DI |
+
+## Step 2: ChallengeViewModel ✅
+
+[ChallengeViewModel.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeViewModel.kt) — 4 StateFlows for list, detail, create, join states.
+
+## Step 3: UI Wiring ✅
+
+| Screen | Changes |
+|---|---|
+| [CreateChallengeScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/CreateChallengeScreen.kt) | Form → Firestore, loading/error states |
+| [SavingsChallengesScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/SavingsChallengesScreen.kt) | Real-time challenge lists, ranking stats |
+| [ChallengeDetailScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeDetailScreen.kt) | Real-time participants/activities |
+| [ChallengeLeaderboardScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeLeaderboardScreen.kt) | Dynamic podium, tier badges |
+
+## Step 4: Shared Budget Real-Time Sync ✅
+
+| File | Changes |
+|---|---|
+| [SharedBudgetRepository.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/data/repository/SharedBudgetRepository.kt) | Dual-write (Supabase + Firestore), real-time expense/member observers |
+| [SharedBudgetViewModel.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/shared/SharedBudgetViewModel.kt) | Firestore listeners → auto-sync to Room → UI auto-refresh |
+
+**Data Flow:**
+1. User A adds expense → Room + Supabase + Firestore
+2. User B's Firestore listener fires → new expense synced to Room → UI updates instantly

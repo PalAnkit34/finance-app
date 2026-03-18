@@ -1,0 +1,93 @@
+# Gamified Challenge System + Real-Time Shared Budget — Implementation Plan
+
+## Current State Analysis
+
+### Feature 1: Gamified Custom Challenge System
+**Screens exist but are 100% hardcoded demo data:**
+
+| Screen | Lines | Status |
+|---|---|---|
+| [SavingsChallengesScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/SavingsChallengesScreen.kt) | 641 | UI done, NO ViewModel |
+| [CreateChallengeScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/CreateChallengeScreen.kt) | 712 | UI done, NO save logic |
+| [ChallengeDetailScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeDetailScreen.kt) | 533 | UI done, hardcoded challenge |
+| [ChallengeLeaderboardScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeLeaderboardScreen.kt) | 313 | UI done, hardcoded rankings |
+| [AchievementsScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/AchievementsScreen.kt) | exists | Not analyzed yet |
+
+**What's missing:** Firebase data models, ViewModel, save/load/join logic, real-time leaderboard.
+
+---
+
+### Feature 2: Real-Time Shared Budget
+**Already has a working system (Room + ViewModel):**
+
+| File | Lines | Status |
+|---|---|---|
+| [SharedBudgetScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/shared/SharedBudgetScreen.kt) | 820 | Full UI with dialogs |
+| [SharedBudgetViewModel.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/shared/SharedBudgetViewModel.kt) | 406 | Working CRUD, contacts, invite |
+| Room entities | [Entities.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/data/local/entity/Entities.kt) | SharedBudget, Member, Expense, Category |
+
+**What's missing:** Firestore real-time sync (currently Room only), FCM push for invites, deep link handling for invite codes.
+
+---
+
+## Proposed Step-by-Step Implementation
+
+### Step 1: Firestore Schema + Kotlin Data Classes (Both Features)
+
+> [!IMPORTANT]
+> This step creates the **Firestore document structure** and matching **Kotlin data classes**. No screens are modified.
+
+#### Challenge System — New Files:
+- **[NEW] `data/model/ChallengeModels.kt`** — Data classes:
+  - [Challenge](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/SavingsChallengesScreen.kt#34-48) (id, name, description, category, type, visibility, targetAmount, rules, penalty, startDate, endDate, creatorId, inviteCode, status)
+  - `ChallengeParticipant` (userId, displayName, progress, totalSaved, streak, joinedAt)
+  - `ChallengeActivity` (userId, description, amount, timestamp)
+  - `UserRanking` (userId, displayName, totalPoints, rank, tier, challengesWon, challengesCompleted)
+
+#### Shared Budget — New Files:
+- **[NEW] `data/model/SharedBudgetModels.kt`** — Firestore DTOs:
+  - `FirestoreSharedBudget` (maps to existing Room entity but adds Firestore sync fields)
+  - `BudgetInvite` (inviteCode, budgetId, inviterUserId, inviteePhone, status)
+
+**Firestore Collections:**
+```
+/challenges/{challengeId}
+/challenges/{challengeId}/participants/{userId}
+/challenges/{challengeId}/activities/{activityId}
+/leaderboard/{userId}
+/sharedBudgets/{budgetId}
+/sharedBudgets/{budgetId}/expenses/{expenseId}
+/budgetInvites/{inviteCode}
+```
+
+### Step 2: ViewModel Logic (Challenge System)
+
+#### [NEW] `ChallengeViewModel.kt`
+- `createChallenge()` → Save to Firestore, generate invite code
+- `joinChallenge(inviteCode)` → Lookup + add participant
+- `fetchActiveChallenges()` → Firestore snapshot listener → StateFlow
+- `fetchLeaderboard()` → Query `/leaderboard` collection ordered by points
+- `updateProgress()` → Update participant data + check if challenge ended → declare winner + award points
+
+### Step 3: Wire ViewModels to Existing UI
+- **[MODIFY] [CreateChallengeScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/CreateChallengeScreen.kt)** — Wire "Create Challenge 🚀" button to ViewModel
+- **[MODIFY] [SavingsChallengesScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/SavingsChallengesScreen.kt)** — Replace hardcoded lists with ViewModel StateFlow
+- **[MODIFY] [ChallengeDetailScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeDetailScreen.kt)** — Load real challenge data by ID
+- **[MODIFY] [ChallengeLeaderboardScreen.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/challenges/ChallengeLeaderboardScreen.kt)** — Load real rankings from Firestore
+
+### Step 4: Shared Budget Real-Time Sync (Enhancement)
+- **[MODIFY] [SharedBudgetViewModel.kt](file:///c:/Users/pc/Desktop/project/finance%20app/FinFree/app/src/main/java/com/finfree/app/presentation/screens/shared/SharedBudgetViewModel.kt)** — Add Firestore snapshot listeners for real-time sync alongside Room
+
+---
+
+## Verification Plan
+
+### Automated
+- Build verification via `./gradlew assembleDebug`
+- Data class serialization tests
+
+### Manual
+- Create a challenge → verify Firestore document appears
+- Join via code → verify participant added
+- Check leaderboard updates in real-time
+- Shared budget: two devices see same budget changes live
